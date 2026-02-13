@@ -1,0 +1,40 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.portfolio_section{
+    background-color: #f8f9fa;
+    text-align: center;
+    padding:60px;
+ 
+}
+.paracolor{
+    color:#6c757d;
+}
+
+.portfolio{
+    float:left;
+    width: calc( (100% - 15px) / 3);
+    margin-right: 5px;
+    
+    
+     
+    
+}
+ 
+.last-element{
+    margin-right: 0;
+}
+
+.img{
+    width:100%;
+    display: block;
+}
+
+.clearfix{
+    clear: both;
+}
+
